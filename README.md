@@ -48,8 +48,9 @@ python projeto.py
 Laços `while` e `for` (aninhados), condicionais aninhadas, operadores lógicos, acumuladores e f-strings.
 
 
-# Class Performance Analyzer
 
+
+# Class Performance Analyzer
  
 Python program that analyzes students final performance across several subjects.
  
